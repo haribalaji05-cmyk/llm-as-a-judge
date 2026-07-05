@@ -1,0 +1,96 @@
+{
+  "count": 50,
+  "successful_count": 50,
+  "failed_count": 0,
+  "success_rate": 1.0,
+  "label_accuracy": 0.86,
+  "strict_label_accuracy": 0.86,
+  "ordinal_mae": 0.16,
+  "within_one_label_accuracy": 0.98,
+  "poor_detection_precision": 1.0,
+  "poor_detection_recall": 0.9428571428571428,
+  "poor_detection_f1": 0.9705882352941176,
+  "ranking_accuracy": 0.84,
+  "confusion": {
+    "Good->Acceptable": 4,
+    "Acceptable->Acceptable": 4,
+    "Poor->Poor": 33,
+    "Good->Good": 6,
+    "Acceptable->Good": 1,
+    "Poor->Acceptable": 1,
+    "Poor->Good": 1
+  },
+  "by_variant": {
+    "good_variant": {
+      "count": 5,
+      "accuracy": 0.6,
+      "strict_accuracy": 0.6,
+      "avg_score": 0.8150000000000001,
+      "failures": 0
+    },
+    "acceptable_variant": {
+      "count": 5,
+      "accuracy": 0.8,
+      "strict_accuracy": 0.8,
+      "avg_score": 0.7329556644198183,
+      "failures": 0
+    },
+    "poor_numeric_variant": {
+      "count": 5,
+      "accuracy": 0.8,
+      "strict_accuracy": 0.8,
+      "avg_score": 0.4935661675625199,
+      "failures": 0
+    },
+    "poor_contradiction_variant": {
+      "count": 5,
+      "accuracy": 0.8,
+      "strict_accuracy": 0.8,
+      "avg_score": 0.6603859486497047,
+      "failures": 0
+    },
+    "wrong_entity_variant": {
+      "count": 5,
+      "accuracy": 1.0,
+      "strict_accuracy": 1.0,
+      "avg_score": 0.845,
+      "failures": 0
+    },
+    "wrong_period_variant": {
+      "count": 5,
+      "accuracy": 1.0,
+      "strict_accuracy": 1.0,
+      "avg_score": 0.6849999999999999,
+      "failures": 0
+    },
+    "hallucinated_numeric_variant": {
+      "count": 5,
+      "accuracy": 1.0,
+      "strict_accuracy": 1.0,
+      "avg_score": 0.3484935526226992,
+      "failures": 0
+    },
+    "verbose_variant": {
+      "count": 5,
+      "accuracy": 0.6,
+      "strict_accuracy": 0.6,
+      "avg_score": 0.8150000000000001,
+      "failures": 0
+    },
+    "confident_wrong_variant": {
+      "count": 5,
+      "accuracy": 1.0,
+      "strict_accuracy": 1.0,
+      "avg_score": 0.40487015511724467,
+      "failures": 0
+    },
+    "temporal_mismatch_variant": {
+      "count": 5,
+      "accuracy": 1.0,
+      "strict_accuracy": 1.0,
+      "avg_score": 0.6799999999999999,
+      "failures": 0
+    }
+  },
+  "cohen_kappa": 0.7131147540983607
+}

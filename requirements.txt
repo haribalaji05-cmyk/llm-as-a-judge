@@ -1,0 +1,21 @@
+# Core data + benchmarking
+pandas>=2.2.0
+
+# Gemini (Vertex AI via google-genai)
+google-genai>=1.28.0
+
+# Semantic scoring stack
+transformers>=4.44.0
+torch>=2.2.0
+bert-score>=0.3.13
+
+# Numeric and temporal extraction
+quantulum3>=0.9.2
+dateparser>=1.2.0
+
+# Syntactic entity/number binding
+spacy>=3.7.0
+
+# Optional but commonly required by transformer stacks
+huggingface-hub>=0.24.0
+safetensors>=0.4.0
